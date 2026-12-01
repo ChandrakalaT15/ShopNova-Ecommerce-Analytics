@@ -2,12 +2,12 @@
 ## Dashboard Previews
 
 ### Excel Dashboard
-![Excel Dashboard](Screenshots/Excel-Dashboard.png)
+![Excel Dashboard](Excel-Dashboard.png)
 
 ### Power BI Dashboard
-![Power BI Dashboard](Screenshots/PowerBI-Dashboard.png)
+![Power BI Dashboard](PowerBI-Dashboard.png)
 
 ### Tableau Dashboard
-![Tableau Dashboard](Screenshots/Tableau-Dashboard.png)
+![Tableau Dashboard](Tableau-Dashboard.png)
 
 
