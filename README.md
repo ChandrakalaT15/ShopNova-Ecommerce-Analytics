@@ -32,7 +32,7 @@ This project demonstrates data cleaning, analysis, KPI calculations and interact
 
 ### Power BI Dashboard
 
-![Power BI Dashboard](Screenshots/PowerBI-Dashboard.png)
+![Power BI Dashboard](Screenshots/PowerBi-Dashboard.png)
 
 ### Tableau Dashboard
 
