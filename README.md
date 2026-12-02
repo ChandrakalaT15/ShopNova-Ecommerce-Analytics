@@ -1,5 +1,3 @@
-# ShopNova-Ecommerce-Analytics
-End-to-End E-commerce Data Analytics Project using Excel, SQL, Power BI and Tableau.
 # ShopNova E-commerce Analytics
 
 An end-to-end e-commerce data analytics project using Excel, SQL, Power BI and Tableau.
